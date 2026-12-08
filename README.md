@@ -4,7 +4,7 @@
 
 **Adaptive Boundary Evolutionary Optimization**
 
-A compact, reproducible Python implementation of real-coded multi-parent evolutionary optimization with adaptive-boundary coefficient generation.
+Python experiments on real-coded multi-parent evolutionary optimization and adaptive-boundary coefficient generation.
 
 [![CI](https://github.com/ZJY-HSBL/BoundEvo/actions/workflows/ci.yml/badge.svg)](https://github.com/ZJY-HSBL/BoundEvo/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB)
@@ -18,7 +18,7 @@ A compact, reproducible Python implementation of real-coded multi-parent evoluti
 <!-- BENCHMARK_RESULTS_START -->
 ## Measured CEC2017 results — 30D
 
-**Real runs, not simulated:** D=30, 3,000 function evaluations per run, 10 paired initial seeds per method, 120 independent optimization trials. ABC, EDBF, and RE share the same initial population for each function/repetition pair.
+D=30, 3,000 function evaluations per run, 10 paired initial seeds per method, 120 independent optimization trials. ABC, EDBF, and RE share the same initial population for each function/repetition pair.
 
 ![CEC2017 30D normalized objective error](docs/figures/cec2017-30d-relative-error.svg)
 
@@ -250,7 +250,7 @@ Functions with the lowest observed average error: ABC 27, EDBF 0, RE 2.
 <!-- BENCHMARK_RESULTS_END -->
 
 <!-- ADVANCED_RESEARCH_START -->
-## Next-stage research: anytime performance and fresh-seed replication
+## Anytime performance and fresh-seed replication
 
 New analyses of **120 actual 100k-FE runs**, not additional optimization runs.
 New log-budget, sample-and-hold anytime loss measures the whole 10k–100k trajectory; lower is better. Endpoint rankings need not match anytime rankings.
