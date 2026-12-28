@@ -2,7 +2,7 @@
 
 # BoundEvo
 
-**Adaptive Boundary Evolutionary Optimization**
+Adaptive Boundary Evolutionary Optimization
 
 Python experiments on real-coded multi-parent evolutionary optimization and adaptive-boundary coefficient generation.
 
@@ -604,7 +604,7 @@ When affine recombination leaves the variable box, offspring are projected back 
 
 ## Release
 
-[v0.10.0](https://github.com/ZJY-HSBL/BoundEvo/releases/tag/v0.10.0) is the current published release. See [CHANGELOG.md](CHANGELOG.md) for version history.
+[v0.14.0](https://github.com/ZJY-HSBL/BoundEvo/releases/tag/v0.14.0) is the current published release. See [CHANGELOG.md](CHANGELOG.md) for version history.
 
 ## License
 
