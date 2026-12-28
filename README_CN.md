@@ -2,13 +2,10 @@
 
 # BoundEvo
 
-**Adaptive Boundary Evolutionary Optimization｜自适应边界演化优化**
-
-面向实数编码多父体重组的轻量级、可复现实验型 Python 演化优化库。
+实数编码多父体重组与自适应边界系数生成的 Python 优化实验。
 
 [![CI](https://github.com/ZJY-HSBL/BoundEvo/actions/workflows/ci.yml/badge.svg)](https://github.com/ZJY-HSBL/BoundEvo/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB)
-![Release](https://img.shields.io/badge/release-v0.14.0-2F6FEB)
+[发布版本](https://github.com/ZJY-HSBL/BoundEvo/releases/tag/v0.14.0)
 ![License](https://img.shields.io/badge/license-MIT-3DA639)
 
 [English](README.md) · [算法说明](docs/algorithm.md) · [实验复现](docs/reproduction.md) · [研究工作流](docs/research_workflow.md) · [实验索引与对比](docs/run_registry.md) · [v0.14.0 说明](docs/releases/v0.14.0.md)
@@ -438,6 +435,8 @@ BoundEvo 解决多父体仿射重组中的一个核心问题：高效生成满�
 
 ## 安装
 
+Python 3.10+。
+
 仅使用核心算法：
 
 ~~~bash
@@ -599,7 +598,7 @@ boundevo report --config configs/report.json
 
 ## Release
 
-[v0.10.0](https://github.com/ZJY-HSBL/BoundEvo/releases/tag/v0.10.0) 为当前正式版本。完整版本记录见 [CHANGELOG.md](CHANGELOG.md)。
+[v0.14.0](https://github.com/ZJY-HSBL/BoundEvo/releases/tag/v0.14.0) 为当前已发布版本。完整版本记录见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## License
 
